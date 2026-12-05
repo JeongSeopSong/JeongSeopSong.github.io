@@ -1,0 +1,22 @@
+# Appointments, education and research interests.
+
+positions:
+  - role: Assistant Professor, School of Real Estate
+    place: Konkuk University
+    years: 2023–
+  - role: Assistant Professor, Business School
+    place: University of Aberdeen
+    years: 2022–2023
+
+# Add degrees here, newest first. The Education block stays hidden while this list is empty.
+# Example:
+#  - degree: PhD in Real Estate
+#    place: National University of Singapore
+#    year: 2022
+education: []
+
+interests:
+  - area: Alternative investments
+    topics: Real estate debt and equity, institutional ownership, funds, structured vehicles
+  - area: Geography of economics and finance
+    topics: Housing markets, regional economic outcomes, financial intermediation, climate finance

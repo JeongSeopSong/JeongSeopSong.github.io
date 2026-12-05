@@ -1,0 +1,135 @@
+# Published and forthcoming journal articles, newest first.
+# Mark the corresponding author with * after the name.
+# Use `doi` when the paper has one; otherwise give `url`.
+# `status: Forthcoming` replaces volume/issue/pages until the issue is assigned.
+
+- authors: [Kang Mo Koo, Jeongseop Song*]
+  title: "Tail Risk Diversification Strategy with Flight-from-Loss Approach: Evidence from U.S. REITs"
+  journal: International Journal of Strategic Property Management
+  index: SSCI
+  year: 2025
+  volume: 29
+  issue: 4
+  pages: 266–286
+  doi: 10.3846/ijspm.2025.24611
+
+- authors: [Jeongseop Song*]
+  title: "Geography of Corporate Networks and Housing Price Spillovers: Evidence from U.S. States"
+  journal: North American Journal of Economics and Finance
+  index: SSCI
+  year: 2025
+  volume: 80
+  pages: 102490
+  doi: 10.1016/j.najef.2025.102490
+
+- authors: [Kang Mo Koo, Jeongseop Song*]
+  title: "Terrorism and Acquisition Decision: Evidence from Real Estate Investment Trusts"
+  journal: Finance Research Letters
+  index: SSCI
+  year: 2025
+  volume: 80
+  pages: 107406
+  doi: 10.1016/j.frl.2025.107406
+
+- authors: [Jeongseop Song*, Fan Zhang]
+  title: "Regional Market Uncertainty and Corporate Investment"
+  journal: North American Journal of Economics and Finance
+  index: SSCI
+  year: 2024
+  volume: 69
+  pages: 102013
+  doi: 10.1016/j.najef.2023.102013
+
+- authors: [Jeongseop Song*]
+  title: "Does Local Economic Uncertainty Matter for Risk of Property Companies? Evidence from US REITs"
+  journal: International Journal of Strategic Property Management
+  index: SSCI
+  year: 2023
+  volume: 27
+  issue: 2
+  pages: 105–119
+  doi: 10.3846/ijspm.2023.19092
+
+- authors: [Jeongseop Song*, Kim Hiang Liow]
+  title: "Industrial Tail Exposure Risk and Asset Price: Evidence from US REITs"
+  journal: Real Estate Economics
+  index: SSCI
+  year: 2023
+  volume: 51
+  issue: 5
+  pages: 1209–1245
+  doi: 10.1111/1540-6229.12402
+
+- authors: [Kim Hiang Liow*, Jeongseop Song, Justin Lau]
+  title: "Investment Dynamics of Singapore Stock and Real Estate Markets"
+  journal: The Singapore Economic Review
+  index: SSCI
+  year: 2022
+  status: Forthcoming
+  doi: 10.1142/S0217590822500588
+
+- authors: [Kim Hiang Liow, Jeongseop Song]
+  title: "Interdependence Dynamics of Corporate Equity and Public Real Estate Markets"
+  journal: Journal of European Real Estate Research
+  index: SCOPUS
+  year: 2022
+  volume: 15
+  issue: 2
+  pages: 147–178
+  doi: 10.1108/JERER-03-2021-0016
+
+- authors: [Kim Hiang Liow, Jeongseop Song]
+  title: "Frequency Volatility Connectedness and Market Integration in International Real Estate Investment Trusts"
+  journal: Finance Research Letters
+  index: SSCI
+  year: 2022
+  volume: 45
+  pages: 102174
+  doi: 10.1016/j.frl.2021.102174
+
+- authors: [Kim Hiang Liow, Jeongseop Song, Xiaoxia Zhou]
+  title: "Volatility Connectedness and Market Dependence across Major Financial Markets in China Economy"
+  journal: Quantitative Finance and Economics
+  year: 2021
+  volume: 5
+  issue: 3
+  pages: 397–420
+  doi: 10.3934/QFE.2021018
+
+- authors: [Kim Hiang Liow, Jeongseop Song]
+  title: "Dynamic Interdependence of ASEAN5 with G5 Stock Markets"
+  journal: Emerging Markets Review
+  index: SSCI
+  year: 2020
+  volume: 45
+  pages: 100740
+  doi: 10.1016/j.ememar.2020.100740
+
+- authors: [Kim Hiang Liow*, Jeongseop Song]
+  title: "Market Integration among the US and Asian Real Estate Investment Trusts in Crisis Times"
+  journal: International Real Estate Review
+  index: SCOPUS
+  year: 2019
+  volume: 22
+  issue: 4
+  pages: 463–512
+  url: https://www.gssinst.org/irer/wp-content/uploads/2020/10/v22n4-market-integration-among-the-us-and-asian-real-estate-investment-trusts-in-crisis-times.pdf
+
+- authors: [Kim Hiang Liow, Yuting Huang, Jeongseop Song]
+  title: "Who Influences the Asian–Pacific Real Estate Markets: The US, Japan or China?"
+  journal: China & World Economy
+  index: SSCI
+  year: 2019
+  volume: 27
+  issue: 6
+  pages: 50–78
+  doi: 10.1111/cwe.12306
+
+- authors: [Kim Hiang Liow, Yuting Huang, Jeongseop Song]
+  title: "Relationship between the United States Housing and Stock Markets: Some Evidence from Wavelet Analysis"
+  journal: North American Journal of Economics and Finance
+  index: SSCI
+  year: 2019
+  volume: 50
+  pages: 101033
+  doi: 10.1016/j.najef.2019.101033

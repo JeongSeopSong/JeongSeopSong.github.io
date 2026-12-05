@@ -1,0 +1,32 @@
+- institution: School of Real Estate, Konkuk University
+  courses:
+    - name: Corporate Finance
+      level: Undergraduate and graduate
+      years: 2023–2025
+    - name: Real Estate Economic Principles
+      level: Undergraduate and graduate
+      years: 2023–2025
+    - name: Econometrics Seminar
+      level: Graduate
+      years: 2024
+
+- institution: Business School, University of Aberdeen
+  courses:
+    - name: Land and Property Economics
+      level: Undergraduate
+      years: 2022
+    - name: Real Estate Finance
+      level: Graduate
+      years: 2022
+    - name: Understanding Statistics
+      level: Undergraduate
+      years: 2022
+
+- institution: Department of Real Estate, National University of Singapore
+  courses:
+    - name: Real Estate Finance and Accounting
+      level: Undergraduate
+      years: 2021
+    - name: Principle of Real Estate Economics
+      level: Undergraduate
+      years: 2021

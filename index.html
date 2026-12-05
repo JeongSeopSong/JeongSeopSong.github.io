@@ -1,0 +1,145 @@
+---
+layout: default
+---
+{% assign me = site.title %}
+<header class="masthead">
+  <div class="masthead-inner">
+    {% if site.photo != "" %}
+    <img class="portrait" src="{{ site.baseurl }}/{{ site.photo }}" alt="Portrait of {{ site.title }}" width="160" height="200">
+    {% endif %}
+    <div class="identity">
+      <h1>{{ site.title }} <span class="name-ko" lang="ko">{{ site.name_ko }}</span></h1>
+      <p class="role">{{ site.role }}<br>{{ site.affiliation }} <span lang="ko">{{ site.affiliation_ko }}</span></p>
+      <ul class="contact">
+        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        {% if site.cv != "" %}<li><a href="{{ site.baseurl }}/{{ site.cv }}">CV (PDF)</a></li>{% endif %}
+        {% for profile in site.profiles %}{% if profile.url != "" %}<li><a href="{{ profile.url }}">{{ profile.label }}</a></li>{% endif %}{% endfor %}
+      </ul>
+    </div>
+  </div>
+  <nav class="sections" aria-label="Sections">
+    <div class="links">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#working-papers">Working papers</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#service">Service</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="block" id="research">
+    <h2>Research</h2>
+    <div class="body">
+      <dl class="interests">
+        {% for item in site.data.cv.interests %}
+        <dt>{{ item.area }}</dt>
+        <dd>{{ item.topics }}</dd>
+        {% endfor %}
+      </dl>
+
+      <h3>Appointments</h3>
+      <ul class="plain rows">
+        {% for pos in site.data.cv.positions %}
+        <li><span>{{ pos.role }}, {{ pos.place }}</span><span class="when">{{ pos.years }}</span></li>
+        {% endfor %}
+      </ul>
+
+      {% if site.data.cv.education.size > 0 %}
+      <h3>Education</h3>
+      <ul class="plain rows">
+        {% for ed in site.data.cv.education %}
+        <li><span>{{ ed.degree }}, {{ ed.place }}</span><span class="when">{{ ed.year }}</span></li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+  </section>
+
+  <section class="block" id="publications">
+    <h2>Publications</h2>
+    <div class="body">
+      <p class="note">* Corresponding author</p>
+      <ol class="ledger">
+        {% assign prev = "" %}
+        {% for p in site.data.publications %}
+        {% if p.doi %}{% assign link = "https://doi.org/" | append: p.doi %}{% else %}{% assign link = p.url %}{% endif %}
+        <li{% if p.year != prev %} class="new-year"{% endif %}>
+          <span class="year">{% if p.year != prev %}{{ p.year }}{% endif %}</span>
+          <div class="cite">
+            <a class="title" href="{{ link }}">{{ p.title }}</a>
+            <span class="authors">{% for a in p.authors %}{% assign plain = a | remove: "*" %}{% if plain == me %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
+            <span class="venue"><em>{{ p.journal }}</em>{% if p.status %}, {{ p.status | downcase }}{% else %}{% if p.volume %} {{ p.volume }}{% endif %}{% if p.issue %}({{ p.issue }}){% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}{% endif %}{% if p.index %}<span class="index">{{ p.index }}</span>{% endif %}</span>
+          </div>
+        </li>
+        {% assign prev = p.year %}
+        {% endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="working-papers">
+    <h2>Working papers</h2>
+    <div class="body">
+      <ul class="plain papers">
+        {% for w in site.data.working_papers %}
+        <li>
+          {% if w.url %}<a class="title" href="{{ w.url }}">{{ w.title }}</a>{% else %}<span class="title">{{ w.title }}</span>{% endif %}
+          {% if w.coauthors or w.note %}<span class="venue">{% if w.coauthors %}with {{ w.coauthors | join: ", " }}{% endif %}{% if w.coauthors and w.note %}. {% endif %}{% if w.note %}{{ w.note }}{% endif %}</span>{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="teaching">
+    <h2>Teaching</h2>
+    <div class="body">
+      {% for t in site.data.teaching %}
+      <h3>{{ t.institution }}</h3>
+      <ul class="plain rows">
+        {% for c in t.courses %}
+        <li><span>{{ c.name }} <span class="muted">{{ c.level }}</span></span><span class="when">{{ c.years }}</span></li>
+        {% endfor %}
+      </ul>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="block" id="service">
+    <h2>Service</h2>
+    <div class="body">
+      <h3>Boards and memberships</h3>
+      <ul class="plain rows">
+        {% for b in site.data.service.boards %}
+        <li{% if b.lang %} lang="{{ b.lang }}"{% endif %}><span>{{ b.role }}, {{ b.body }}</span><span class="when">{{ b.years }}</span></li>
+        {% endfor %}
+      </ul>
+
+      <h3>Research projects</h3>
+      <ul class="plain rows" lang="ko">
+        {% for r in site.data.service.projects %}
+        <li><span>{{ r.title }} <span class="muted">{{ r.sponsor }}</span></span><span class="when">{{ r.year }}</span></li>
+        {% endfor %}
+      </ul>
+
+      <h3>External evaluation</h3>
+      <ul class="plain rows" lang="ko">
+        {% for e in site.data.service.reviewer %}
+        <li><span>{{ e.role }}, {{ e.body }}</span><span class="when">{{ e.year }}</span></li>
+        {% endfor %}
+      </ul>
+
+      <h3>Referee for journals</h3>
+      <p class="journals">{{ site.data.service.referee.international | join: ", " }}</p>
+      <p class="journals">{{ site.data.service.referee.korean | join: ", " }}</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p>Updated {{ site.time | date: "%B %Y" }}</p>
+</footer>

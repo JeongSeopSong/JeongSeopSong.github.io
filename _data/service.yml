@@ -1,0 +1,66 @@
+# Professional service. Korean names are kept as written; `lang: ko` marks them for the browser.
+
+boards:
+  - role: 부위원장
+    body: 한국주택학회 학술위원회
+    years: 2026–
+    lang: ko
+  - role: 부위원장
+    body: 한국주택학회 신진학자위원회
+    years: 2025
+    lang: ko
+  - role: 부위원장
+    body: 한국부동산분석학회 국제위원회
+    years: 2023–
+    lang: ko
+  - role: Editorial Board
+    body: Land and Housing Review (토지주택연구)
+    years: 2023–
+  - role: Member
+    body: American Real Estate and Urban Economics Association
+    years: 2023–
+  - role: Member
+    body: American Economic Association
+    years: 2022–
+
+projects:
+  - title: 국민의 상장리츠 투자 촉진을 위한 제도개선 방안 연구
+    sponsor: 국토교통부
+    year: 2026
+  - title: 경기도형 공공인프라 리츠사업 활용을 위한 정책연구
+    sponsor: 경기연구원
+    year: 2025
+  - title: 지역경제 활성화를 위한 지역금융 발전 방안 연구
+    sponsor: 행정안전부
+    year: 2024
+
+reviewer:
+  - role: 평가위원
+    body: 충청북도교육청
+    year: 2025
+  - role: 평가위원
+    body: 한국개발연구원 KDI
+    year: 2023
+
+referee:
+  international:
+    - Applied Economics
+    - Applied Economics Letters
+    - Asia-Pacific Journal of Accounting and Finance
+    - Asia-Pacific Journal of Financial Studies
+    - Finance Research Letters
+    - Financial Innovation
+    - International Journal of Managerial Finance
+    - International Journal of Urban Sciences
+    - International Real Estate Review
+    - Journal of Housing and the Built Environment
+    - Journal of Property Research
+    - Journal of Real Estate Portfolio Management
+    - PLOS ONE
+    - Regional Science and Urban Economics
+    - The Singapore Economic Review
+  korean:
+    - Journal of Humanities and Social Sciences
+    - Journal of Korea Planning Association
+    - Korea Real Estate Analyst Association
+    - Review of Real Estate and Urban Studies

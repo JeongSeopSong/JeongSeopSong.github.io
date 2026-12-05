@@ -1,0 +1,30 @@
+# jeongseopsong.github.io
+
+Personal academic homepage, built by GitHub Pages with Jekyll. There is no local build step: push to `main` and GitHub rebuilds the site.
+
+## Updating content
+
+All content lives in data files. Edit them directly on github.com or locally.
+
+| What | File |
+|---|---|
+| Name, title, email, photo, CV, Scholar/SSRN/ORCID links | `_config.yml` |
+| Appointments, education, research interests | `_data/cv.yml` |
+| Journal articles (newest first) | `_data/publications.yml` |
+| Working papers | `_data/working_papers.yml` |
+| Teaching | `_data/teaching.yml` |
+| Boards, projects, evaluation, referee journals | `_data/service.yml` |
+
+Adding a paper: copy an existing entry at the top of `_data/publications.yml` and change the fields. Put `*` after the corresponding author's name. Use `doi` when there is one; otherwise `url`. For accepted papers without an issue yet, write `status: Forthcoming` instead of volume and pages.
+
+Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `assets/cv.pdf`) and set `photo` and `cv` in `_config.yml`.
+
+## Search engines
+
+`/sitemap.xml` and `/robots.txt` are generated on every build. To register the site with Google Search Console or Naver Search Advisor, choose the HTML tag method, copy the `content` value of the tag they show, and paste it into `google_site_verification` or `naver_site_verification` in `_config.yml`.
+
+## Layout
+
+- `index.html`: the page itself (Liquid template over the data files)
+- `_layouts/default.html`: HTML head, metadata for search engines
+- `assets/css/site.css`: styles

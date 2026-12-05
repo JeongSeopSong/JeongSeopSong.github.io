@@ -1,0 +1,39 @@
+title: Jeongseop Song
+name_ko: 송정섭
+role: Assistant Professor, School of Real Estate
+affiliation: Konkuk University
+affiliation_ko: 건국대학교
+email: jssong23@konkuk.ac.kr
+description: >-
+  Jeongseop Song is an assistant professor at the School of Real Estate,
+  Konkuk University, working on real estate finance, alternative investments
+  and the geography of economics and finance.
+
+url: https://jeongseopsong.github.io
+baseurl: ""
+
+# Profile photo and CV, relative to the site root (e.g. assets/img/profile.jpg,
+# assets/cv.pdf). Leave empty to hide.
+photo: ""
+cv: ""
+
+# External profiles. Entries with an empty url are not shown.
+profiles:
+  - label: Google Scholar
+    url: ""
+  - label: SSRN
+    url: ""
+  - label: ORCID
+    url: ""
+
+# Search engine ownership codes. Paste only the content value of the meta tag
+# that Google Search Console / Naver Search Advisor gives you.
+google_site_verification: ""
+naver_site_verification: ""
+
+# Generates /sitemap.xml and /robots.txt pointing to it.
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - README.md
