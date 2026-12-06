@@ -8,12 +8,12 @@ positions:
     place: University of Aberdeen
     years: 2022–2023
 
-# Add degrees here, newest first. The Education block stays hidden while this list is empty.
-# Example:
-#  - degree: PhD in Real Estate
-#    place: National University of Singapore
-#    year: 2022
-education: []
+# Degrees, newest first. `year` is optional.
+education:
+  - degree: PhD in Real Estate
+    place: National University of Singapore
+  - degree: PhD in Real Estate
+    place: Konkuk University
 
 interests:
   - area: Alternative investments

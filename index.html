@@ -44,14 +44,15 @@ layout: default
       <li><span class="what">{{ pos.role }}<span class="where">{{ pos.place }}</span></span><span class="when">{{ pos.years }}</span></li>
       {% endfor %}
     </ul>
-    {% if site.data.cv.education.size > 0 %}
-    <h3>Education</h3>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
     <ul class="entries">
       {% for ed in site.data.cv.education %}
       <li><span class="what">{{ ed.degree }}<span class="where">{{ ed.place }}</span></span><span class="when">{{ ed.year }}</span></li>
       {% endfor %}
     </ul>
-    {% endif %}
   </section>
 
   <section id="research">
