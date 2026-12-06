@@ -1,7 +1,11 @@
 # Published and forthcoming journal articles, newest first.
-# Mark the corresponding author with * after the name.
+# `authors` keeps the published order; * marks the corresponding author.
+# The page lists co-authors as "with ..." and does not show * or `index`;
+# both stay here for CVs and institutional reports.
 # Use `doi` when the paper has one; otherwise give `url`.
 # `status: Forthcoming` replaces volume/issue/pages until the issue is assigned.
+# Optional per paper: `abstract` (shown behind an Abstract toggle),
+# `ssrn` and `pdf` (full URLs or paths under assets/).
 
 - authors: [Kang Mo Koo, Jeongseop Song*]
   title: "Tail Risk Diversification Strategy with Flight-from-Loss Approach: Evidence from U.S. REITs"

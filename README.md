@@ -12,8 +12,10 @@ All content lives in data files. Edit them directly on github.com or locally.
 | Appointments, education, research interests | `_data/cv.yml` |
 | Journal articles (newest first) | `_data/publications.yml` |
 | Working papers | `_data/working_papers.yml` |
+| Research projects | `_data/projects.yml` |
+| Seminar and conference presentations, discussions | `_data/presentations.yml` |
 | Teaching | `_data/teaching.yml` |
-| Boards, projects, evaluation, referee journals | `_data/service.yml` |
+| Committee, editorial and evaluation roles, memberships, referee journals | `_data/service.yml` |
 
 Adding a paper: copy an existing entry at the top of `_data/publications.yml` and change the fields. Put `*` after the corresponding author's name. Use `doi` when there is one; otherwise `url`. For accepted papers without an issue yet, write `status: Forthcoming` instead of volume and pages.
 

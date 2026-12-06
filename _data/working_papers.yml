@@ -1,5 +1,5 @@
 # Working papers. `coauthors` render as "with ...", `note` as the review status.
-# Add `url` (SSRN or PDF) when a draft is public.
+# Optional: `abstract`, `ssrn`, `pdf` (same as in publications.yml).
 
 - title: "Who Responds to Climate Risk? Evidence from Real Estate Investors"
   coauthors: [Jamie Chung]
