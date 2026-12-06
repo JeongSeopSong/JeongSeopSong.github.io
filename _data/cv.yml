@@ -12,8 +12,10 @@ positions:
 education:
   - degree: PhD in Real Estate
     place: National University of Singapore
-  - degree: PhD in Real Estate
+    year: 2022
+  - degree: BS in Real Estate
     place: Konkuk University
+    year: 2017
 
 interests:
   - area: Alternative investments
