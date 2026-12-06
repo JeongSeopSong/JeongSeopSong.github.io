@@ -1,24 +1,7 @@
 ---
 layout: default
 ---
-{% assign me = site.title %}
-{% assign presentations = site.data.presentations %}
-
-<nav class="bar" aria-label="Sections">
-  <div class="wrap bar-inner">
-    <a class="bar-name" href="#top">{{ site.title }}</a>
-    <div class="bar-links">
-      <a href="#research">Research</a>
-      <a href="#service">Service</a>
-      <a href="#publications">Publications</a>
-      <a href="#working-papers">Working Papers</a>
-      <a href="#projects">Projects</a>
-      <a href="#teaching">Teaching</a>
-    </div>
-  </div>
-</nav>
-
-<header class="masthead" id="top">
+<header class="masthead">
   <div class="wrap masthead-inner">
     {% if site.photo != "" %}
     <img class="portrait" src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.title }}" width="176" height="220">
@@ -55,8 +38,8 @@ layout: default
     </ul>
   </section>
 
-  <section id="research">
-    <h2>Research</h2>
+  <section id="interests">
+    <h2>Research Interests</h2>
     <dl class="interests">
       {% for item in site.data.cv.interests %}
       <div>
@@ -65,6 +48,7 @@ layout: default
       </div>
       {% endfor %}
     </dl>
+    <p class="more"><a href="{{ '/research/' | relative_url }}">Publications, working papers and projects</a></p>
   </section>
 
   <section id="service">
@@ -80,75 +64,4 @@ layout: default
     <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}</p>
   </section>
 
-  <section id="publications">
-    <h2>Publications</h2>
-    <ol class="papers">
-      {% for p in site.data.publications %}
-      {% if p.doi %}{% assign link = "https://doi.org/" | append: p.doi %}{% else %}{% assign link = p.url %}{% endif %}
-      {% assign co = "" %}
-      {% for a in p.authors %}{% assign plain = a | remove: "*" %}{% unless plain == me %}{% if co == "" %}{% assign co = plain %}{% else %}{% assign co = co | append: "|" | append: plain %}{% endif %}{% endunless %}{% endfor %}
-      <li>
-        <a class="paper-title" href="{{ link }}">{{ p.title }}</a>
-        {% if co != "" %}{% assign names = co | split: "|" %}<p class="with">with {% for n in names %}{% if forloop.last and forloop.length > 1 %}{% if forloop.length > 2 %},{% endif %} and {% elsif forloop.index > 1 %}, {% endif %}{{ n }}{% endfor %}</p>{% endif %}
-        <p class="pub"><em>{{ p.journal }}</em>{% if p.status %}, {{ p.status | downcase }}{% else %}, {{ p.year }}{% if p.volume %}, {{ p.volume }}{% if p.issue %}({{ p.issue }}){% endif %}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}{% endif %}</p>
-        {% if p.ssrn or p.pdf %}<p class="paper-links">{% if p.ssrn %}<a href="{{ p.ssrn }}">SSRN</a>{% endif %}{% if p.pdf %}<a href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}</p>{% endif %}
-        {% if p.abstract %}<details class="abstract"><summary>Abstract</summary><p>{{ p.abstract }}</p></details>{% endif %}
-      </li>
-      {% endfor %}
-    </ol>
-  </section>
-
-  <section id="working-papers">
-    <h2>Working Papers</h2>
-    <ol class="papers">
-      {% for w in site.data.working_papers %}
-      <li>
-        {% if w.ssrn %}<a class="paper-title" href="{{ w.ssrn }}">{{ w.title }}</a>{% else %}<span class="paper-title">{{ w.title }}</span>{% endif %}
-        {% if w.coauthors %}<p class="with">with {% for n in w.coauthors %}{% if forloop.last and forloop.length > 1 %}{% if forloop.length > 2 %},{% endif %} and {% elsif forloop.index > 1 %}, {% endif %}{{ n }}{% endfor %}</p>{% endif %}
-        {% if w.note %}<p class="pub">{{ w.note }}</p>{% endif %}
-        {% if w.pdf %}<p class="paper-links"><a href="{{ w.pdf | relative_url }}">PDF</a></p>{% endif %}
-        {% if w.abstract %}<details class="abstract"><summary>Abstract</summary><p>{{ w.abstract }}</p></details>{% endif %}
-      </li>
-      {% endfor %}
-    </ol>
-  </section>
-
-  <section id="projects">
-    {% if presentations.size > 0 %}
-    <h2>Projects and Presentations</h2>
-    <h3>Research projects</h3>
-    {% else %}
-    <h2>Research Projects</h2>
-    {% endif %}
-    <ul class="entries" lang="ko">
-      {% for r in site.data.projects %}
-      <li><span class="what">{{ r.title }}<span class="where">{{ r.sponsor }}</span></span><span class="when">{{ r.year }}</span></li>
-      {% endfor %}
-    </ul>
-    {% if presentations.size > 0 %}
-    <h3>Presentations and discussions</h3>
-    <ul class="entries">
-      {% for t in presentations %}
-      <li><span class="what">{{ t.event }}{% if t.place %}, {{ t.place }}{% endif %}<span class="where">{{ t.role }}{% if t.paper %}: {{ t.paper }}{% endif %}</span></span><span class="when">{{ t.year }}</span></li>
-      {% endfor %}
-    </ul>
-    {% endif %}
-  </section>
-
-  <section id="teaching">
-    <h2>Teaching</h2>
-    {% for t in site.data.teaching %}
-    <h3>{{ t.institution }}</h3>
-    <ul class="entries">
-      {% for c in t.courses %}
-      <li><span class="what">{{ c.name }}<span class="where">{{ c.level }}</span></span><span class="when">{{ c.years }}</span></li>
-      {% endfor %}
-    </ul>
-    {% endfor %}
-  </section>
-
 </main>
-
-<footer class="wrap foot">
-  <p>Updated {{ site.time | date: "%B %Y" }}</p>
-</footer>

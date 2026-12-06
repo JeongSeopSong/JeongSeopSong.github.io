@@ -1,0 +1,17 @@
+---
+layout: default
+title: Teaching
+description: Courses taught by Jeongseop Song at Konkuk University, the University of Aberdeen and the National University of Singapore.
+---
+<main id="main" class="wrap">
+  {% for t in site.data.teaching %}
+  <section>
+    <h2>{{ t.institution }}</h2>
+    <ul class="entries">
+      {% for c in t.courses %}
+      <li><span class="what">{{ c.name }}<span class="where">{{ c.level }}</span></span><span class="when">{{ c.years }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</main>
