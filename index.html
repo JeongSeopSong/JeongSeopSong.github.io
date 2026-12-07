@@ -60,6 +60,17 @@ layout: default
     </ul>
   </section>
 
+  {% if site.data.presentations.size > 0 %}
+  <section id="talks">
+    <h2>Invited Talks</h2>
+    <ul class="entries">
+      {% for t in site.data.presentations %}
+      <li{% if t.lang %} lang="{{ t.lang }}"{% endif %}><span class="what">{% if t.role %}{{ t.role }}: {% endif %}{{ t.title }}{% if t.event %}<span class="where">{{ t.event }}</span>{% endif %}</span><span class="when">{{ t.year }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   <section id="service">
     <h2>Service</h2>
     <ul class="entries">
@@ -68,15 +79,6 @@ layout: default
       {% endfor %}
     </ul>
     <p class="aside">Member of {% for m in site.data.service.memberships %}{% if forloop.last and forloop.length > 1 %} and {% elsif forloop.index > 1 %}, {% endif %}the {{ m.body }} (since {{ m.since }}){% endfor %}.</p>
-
-    {% if site.data.presentations.size > 0 %}
-    <h3 id="presentations">Presentations</h3>
-    <ul class="entries">
-      {% for t in site.data.presentations %}
-      <li{% if t.lang %} lang="{{ t.lang }}"{% endif %}><span class="what">{% if t.role %}{{ t.role }}: {% endif %}{{ t.title }}{% if t.event %}<span class="where">{{ t.event }}</span>{% endif %}</span><span class="when">{{ t.year }}</span></li>
-      {% endfor %}
-    </ul>
-    {% endif %}
 
     <h3>Referee</h3>
     <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}.</p>
