@@ -1,10 +1,22 @@
-# Seminar and conference presentations and discussions, newest first.
-# The list stays hidden on the page while it is empty.
+# Seminar and conference presentations, newest first. Shown on Home between
+# Research Projects and Service; the section stays hidden while the list is empty.
 #
-# - year: 2025
-#   event: AREUEA International Conference
-#   place: Seoul
-#   role: Discussant          # Presenter or Discussant
-#   paper: "Paper title"      # optional
+# - year: 2026
+#   title: "Presentation title"
+#   event: 한국주택학회 정기학술대회      # optional, shown after the title
+#   role: Discussant                    # optional, shown before the title
+#   lang: ko                            # for Korean entries
 
-[]
+- year: 2026
+  title: 임대주택리츠 재구조화와 재원 다변화
+  event: 한국주택학회 정기학술대회
+  lang: ko
+
+- year: 2026
+  title: 임대주택 공급체계 다변화
+  event: 국회 세미나
+  lang: ko
+
+- year: 2025
+  title: 상장리츠 활성화 방안
+  lang: ko

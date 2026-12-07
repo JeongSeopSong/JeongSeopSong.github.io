@@ -4,13 +4,11 @@ title: Research
 description: Publications and working papers of Jeongseop Song, School of Real Estate, Konkuk University.
 ---
 {% assign me = site.title %}
-{% assign presentations = site.data.presentations %}
 <main id="main" class="wrap">
 
   <ul class="page-toc">
     <li><a href="#publications">Publications</a></li>
     <li><a href="#working-papers">Working Papers</a></li>
-    {% if presentations.size > 0 %}<li><a href="#presentations">Presentations</a></li>{% endif %}
   </ul>
 
   <section id="publications">
@@ -45,16 +43,5 @@ description: Publications and working papers of Jeongseop Song, School of Real E
       {% endfor %}
     </ol>
   </section>
-
-  {% if presentations.size > 0 %}
-  <section id="presentations">
-    <h2>Presentations</h2>
-    <ul class="entries">
-      {% for t in presentations %}
-      <li><span class="what">{{ t.event }}{% if t.place %}, {{ t.place }}{% endif %}<span class="where">{{ t.role }}{% if t.paper %}: {{ t.paper }}{% endif %}</span></span><span class="when">{{ t.year }}</span></li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
 
 </main>

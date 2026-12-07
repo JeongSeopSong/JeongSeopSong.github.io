@@ -60,6 +60,17 @@ layout: default
     </ul>
   </section>
 
+  {% if site.data.presentations.size > 0 %}
+  <section id="presentations">
+    <h2>Presentations</h2>
+    <ul class="entries">
+      {% for t in site.data.presentations %}
+      <li{% if t.lang %} lang="{{ t.lang }}"{% endif %}><span class="what">{% if t.role %}{{ t.role }}: {% endif %}{{ t.title }}{% if t.event %}<span class="where">{{ t.event }}</span>{% endif %}</span><span class="when">{{ t.year }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   <section id="service">
     <h2>Service</h2>
     <ul class="entries">
