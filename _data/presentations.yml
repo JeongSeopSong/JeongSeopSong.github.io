@@ -4,7 +4,7 @@
 # - year: 2026
 #   title: "Presentation title"
 #   event: 한국주택학회 정기학술대회      # optional, shown after the title
-#   role: Discussant                    # optional, shown before the title
+#   role: 토론                          # optional, shown before the title (e.g. 토론, 좌장, Discussant)
 #   lang: ko                            # for Korean entries
 
 - year: 2026
@@ -15,6 +15,7 @@
 - year: 2026
   title: 전월세 안심신탁사업을 통한 주거안정 금융혁신
   event: 정책 대토론회
+  role: 토론
   lang: ko
 
 - year: 2026
