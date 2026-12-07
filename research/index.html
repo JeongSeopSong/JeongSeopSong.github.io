@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Research
-description: Publications, working papers and research projects of Jeongseop Song, School of Real Estate, Konkuk University.
+description: Publications and working papers of Jeongseop Song, School of Real Estate, Konkuk University.
 ---
 {% assign me = site.title %}
 {% assign presentations = site.data.presentations %}
@@ -10,7 +10,7 @@ description: Publications, working papers and research projects of Jeongseop Son
   <ul class="page-toc">
     <li><a href="#publications">Publications</a></li>
     <li><a href="#working-papers">Working Papers</a></li>
-    <li><a href="#projects">{% if presentations.size > 0 %}Projects and Presentations{% else %}Research Projects{% endif %}</a></li>
+    {% if presentations.size > 0 %}<li><a href="#presentations">Presentations</a></li>{% endif %}
   </ul>
 
   <section id="publications">
@@ -46,26 +46,15 @@ description: Publications, working papers and research projects of Jeongseop Son
     </ol>
   </section>
 
-  <section id="projects">
-    {% if presentations.size > 0 %}
-    <h2>Projects and Presentations</h2>
-    <h3>Research projects</h3>
-    {% else %}
-    <h2>Research Projects</h2>
-    {% endif %}
-    <ul class="entries" lang="ko">
-      {% for r in site.data.projects %}
-      <li><span class="what">{{ r.title }}<span class="where">{{ r.sponsor }}</span></span><span class="when">{{ r.year }}</span></li>
-      {% endfor %}
-    </ul>
-    {% if presentations.size > 0 %}
-    <h3>Presentations and discussions</h3>
+  {% if presentations.size > 0 %}
+  <section id="presentations">
+    <h2>Presentations</h2>
     <ul class="entries">
       {% for t in presentations %}
       <li><span class="what">{{ t.event }}{% if t.place %}, {{ t.place }}{% endif %}<span class="where">{{ t.role }}{% if t.paper %}: {{ t.paper }}{% endif %}</span></span><span class="when">{{ t.year }}</span></li>
       {% endfor %}
     </ul>
-    {% endif %}
   </section>
+  {% endif %}
 
 </main>

@@ -48,7 +48,16 @@ layout: default
       </div>
       {% endfor %}
     </dl>
-    <p class="more"><a href="{{ '/research/' | relative_url }}">Publications, working papers and projects</a></p>
+    <p class="more"><a href="{{ '/research/' | relative_url }}">Publications and working papers</a></p>
+  </section>
+
+  <section id="projects">
+    <h2>Research Projects</h2>
+    <ul class="entries" lang="ko">
+      {% for r in site.data.projects %}
+      <li><span class="what">{{ r.title }}<span class="where">{{ r.sponsor }}</span></span><span class="when">{{ r.year }}</span></li>
+      {% endfor %}
+    </ul>
   </section>
 
   <section id="service">

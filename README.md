@@ -27,8 +27,8 @@ Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `ass
 
 ## Layout
 
-- `index.html`: Home (appointments, education, research interests, service)
-- `research/index.html`: Research (publications, working papers, projects and presentations)
+- `index.html`: Home (appointments, education, research interests, research projects, service)
+- `research/index.html`: Research (publications, working papers and, once added, presentations)
 - `teaching/index.html`: Teaching
 - `_layouts/default.html`: shared head, search engine metadata, top bar and footer. The CV link appears in the bar once `cv` is set.
 - `assets/css/site.css`: styles
