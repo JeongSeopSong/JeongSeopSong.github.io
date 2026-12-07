@@ -62,7 +62,7 @@ layout: default
 
   {% if site.data.presentations.size > 0 %}
   <section id="talks">
-    <h2>Invited Talks</h2>
+    <h2>Policy Talks</h2>
     <ul class="entries">
       {% for t in site.data.presentations %}
       <li{% if t.lang %} lang="{{ t.lang }}"{% endif %}><span class="what">{% if t.role %}{{ t.role }}: {% endif %}{{ t.title }}{% if t.event %}<span class="where">{{ t.event }}</span>{% endif %}</span><span class="when">{{ t.year }}</span></li>

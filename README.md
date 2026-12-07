@@ -13,7 +13,7 @@ All content lives in data files. Edit them directly on github.com or locally.
 | Journal articles (newest first) | `_data/publications.yml` |
 | Working papers | `_data/working_papers.yml` |
 | Research projects | `_data/projects.yml` |
-| Invited talks (Home, between Research Projects and Service) | `_data/presentations.yml` |
+| Policy talks (Home, between Research Projects and Service) | `_data/presentations.yml` |
 | Teaching | `_data/teaching.yml` |
 | Committee, editorial and evaluation roles, memberships, referee journals | `_data/service.yml` |
 
@@ -27,7 +27,7 @@ Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `ass
 
 ## Layout
 
-- `index.html`: Home (appointments, education, research interests, research projects, invited talks, service)
+- `index.html`: Home (appointments, education, research interests, research projects, policy talks, service)
 - `research/index.html`: Research (publications and working papers)
 - `teaching/index.html`: Teaching
 - `_layouts/default.html`: shared head, search engine metadata, top bar and footer. The CV link appears in the bar once `cv` is set.
