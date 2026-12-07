@@ -32,3 +32,5 @@ Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `ass
 - `teaching/index.html`: Teaching
 - `_layouts/default.html`: shared head, search engine metadata, top bar and footer. The CV link appears in the bar once `cv` is set.
 - `assets/css/site.css`: styles
+- `404.html`: page shown for broken links (not indexed by search engines)
+- `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: site icons

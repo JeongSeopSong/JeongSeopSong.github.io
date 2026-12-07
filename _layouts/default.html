@@ -8,25 +8,34 @@
   <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} {{ site.name_ko }} | {{ site.affiliation }}{% endif %}</title>
   <meta name="description" content="{{ description }}">
   <link rel="canonical" href="{{ canonical }}">
-  <meta name="robots" content="index, follow">
-  {% if site.google_site_verification != "" %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
-  {% if site.naver_site_verification != "" %}<meta name="naver-site-verification" content="{{ site.naver_site_verification }}">{% endif %}
+  <meta name="robots" content="{{ page.robots | default: 'index, follow' }}">
+  {% if site.google_site_verification and site.google_site_verification != "" %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
+  {% if site.naver_site_verification and site.naver_site_verification != "" %}<meta name="naver-site-verification" content="{{ site.naver_site_verification }}">{% endif %}
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="32x32">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }} {{ site.name_ko }}">
   <meta property="og:description" content="{{ description }}">
   <meta property="og:url" content="{{ canonical }}">
-  {% if site.photo != "" %}<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/{{ site.photo }}">{% endif %}
+  {% if site.photo and site.photo != "" %}<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/{{ site.photo }}">{% endif %}
   {% if page.url == "/" %}
+  {% assign same_as = "" | split: "" %}
+  {% for profile in site.profiles %}{% if profile.url and profile.url != "" %}{% assign same_as = same_as | push: profile.url %}{% endif %}{% endfor %}
+  {% assign schools = site.data.cv.education | map: "place" | uniq %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "{{ site.title }}",
-    "alternateName": "{{ site.name_ko }}",
-    "jobTitle": "{{ site.role }}",
-    "email": "mailto:{{ site.email }}",
-    "url": "{{ site.url }}{{ site.baseurl }}/",
-    "worksFor": { "@type": "CollegeOrUniversity", "name": "{{ site.affiliation }}" }
+    "name": {{ site.title | jsonify }},
+    "alternateName": {{ site.name_ko | jsonify }},
+    "jobTitle": {{ site.role | jsonify }},
+    "email": {{ site.email | prepend: "mailto:" | jsonify }},
+    "url": {{ site.url | append: site.baseurl | append: "/" | jsonify }},
+    {% if site.photo and site.photo != "" %}"image": {{ site.url | append: site.baseurl | append: "/" | append: site.photo | jsonify }},
+    {% endif %}{% if same_as.size > 0 %}"sameAs": {{ same_as | jsonify }},
+    {% endif %}"alumniOf": [{% for s in schools %}{ "@type": "CollegeOrUniversity", "name": {{ s | jsonify }} }{% unless forloop.last %}, {% endunless %}{% endfor %}],
+    "worksFor": { "@type": "CollegeOrUniversity", "name": {{ site.affiliation | jsonify }} }
   }
   </script>
   {% endif %}
@@ -45,7 +54,7 @@
       <div class="bar-links">
         <a href="{{ '/research/' | relative_url }}"{% if page.url == "/research/" %} aria-current="page"{% endif %}>Research</a>
         <a href="{{ '/teaching/' | relative_url }}"{% if page.url == "/teaching/" %} aria-current="page"{% endif %}>Teaching</a>
-        {% if site.cv != "" %}<a href="{{ site.cv | relative_url }}">CV</a>{% endif %}
+        {% if site.cv and site.cv != "" %}<a href="{{ site.cv | relative_url }}">CV</a>{% endif %}
       </div>
     </div>
   </nav>

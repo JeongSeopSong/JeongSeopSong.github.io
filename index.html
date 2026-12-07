@@ -3,7 +3,7 @@ layout: default
 ---
 <header class="masthead">
   <div class="wrap masthead-inner">
-    {% if site.photo != "" %}
+    {% if site.photo and site.photo != "" %}
     <img class="portrait" src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.title }}" width="176" height="220">
     {% endif %}
     <div class="identity">
@@ -11,8 +11,8 @@ layout: default
       <p class="role">{{ site.role }}<br>{{ site.affiliation }} <span lang="ko">{{ site.affiliation_ko }}</span></p>
       <ul class="contact">
         <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-        {% if site.cv != "" %}<li><a href="{{ site.cv | relative_url }}">Curriculum Vitae</a></li>{% endif %}
-        {% for profile in site.profiles %}{% if profile.url != "" %}<li><a href="{{ profile.url }}">{{ profile.label }}</a></li>{% endif %}{% endfor %}
+        {% if site.cv and site.cv != "" %}<li><a href="{{ site.cv | relative_url }}">Curriculum Vitae</a></li>{% endif %}
+        {% for profile in site.profiles %}{% if profile.url and profile.url != "" %}<li><a href="{{ profile.url }}">{{ profile.label }}</a></li>{% endif %}{% endfor %}
       </ul>
     </div>
   </div>
@@ -61,7 +61,7 @@ layout: default
     <p class="aside">Member of {% for m in site.data.service.memberships %}{% if forloop.last and forloop.length > 1 %} and {% elsif forloop.index > 1 %}, {% endif %}the {{ m.body }} (since {{ m.since }}){% endfor %}.</p>
 
     <h3>Referee</h3>
-    <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}</p>
+    <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}.</p>
   </section>
 
 </main>
