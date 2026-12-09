@@ -2,6 +2,10 @@
 # newest first. Korean entries keep their original names; `lang: ko` marks them.
 
 roles:
+  - role: 위원
+    body: 국민연금 대체투자위원회
+    years: 2026
+    lang: ko
   - role: 부위원장
     body: 한국주택학회 학술위원회
     years: 2026–

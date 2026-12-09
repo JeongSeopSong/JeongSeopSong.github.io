@@ -1,10 +1,10 @@
-# Selected talks, newest first. Shown on Home as "Selected Talks", between
-# Research Projects and Service; the section stays hidden while it is empty.
+# Selected talks, newest first. Shown on the Talks page (talks/index.html),
+# one card per talk: year, title, then role and event.
 #
 # - year: 2026
 #   title: "Presentation title"
-#   event: 한국주택학회 정기학술대회      # optional, shown after the title
-#   role: 토론                          # optional, shown before the title (e.g. 토론, 좌장, Discussant)
+#   event: 한국주택학회 정기학술대회      # optional, shown under the title
+#   role: 토론                          # optional, shown before the event (e.g. 토론, 좌장, Discussant)
 #   lang: ko                            # for Korean entries
 
 - year: 2026

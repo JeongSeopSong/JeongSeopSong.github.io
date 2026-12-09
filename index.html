@@ -1,18 +1,18 @@
 ---
 layout: default
 ---
-<header class="masthead">
+<header class="band">
   <div class="wrap masthead-inner">
     {% if site.photo and site.photo != "" %}
     <img class="portrait" src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.title }}" width="176" height="220">
     {% endif %}
     <div class="identity">
       <h1>{{ site.title }} <span class="name-ko" lang="ko">{{ site.name_ko }}</span></h1>
-      <p class="role">{{ site.role }}<br>{{ site.affiliation }} <span lang="ko">{{ site.affiliation_ko }}</span></p>
+      <p class="role"><strong>{{ site.role }}</strong><br>{{ site.affiliation }} <span lang="ko">{{ site.affiliation_ko }}</span></p>
       <ul class="contact">
-        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-        {% if site.cv and site.cv != "" %}<li><a href="{{ site.cv | relative_url }}">Curriculum Vitae</a></li>{% endif %}
-        {% for profile in site.profiles %}{% if profile.url and profile.url != "" %}<li><a href="{{ profile.url }}">{{ profile.label }}</a></li>{% endif %}{% endfor %}
+        <li><a class="btn primary" href="mailto:{{ site.email }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>{{ site.email }}</a></li>
+        {% if site.cv and site.cv != "" %}<li><a class="btn" href="{{ site.cv | relative_url }}">CV</a></li>{% endif %}
+        {% for profile in site.profiles %}{% if profile.url and profile.url != "" %}<li><a class="btn" href="{{ profile.url }}">{{ profile.label }}</a></li>{% endif %}{% endfor %}
       </ul>
     </div>
   </div>
@@ -59,17 +59,6 @@ layout: default
       {% endfor %}
     </ul>
   </section>
-
-  {% if site.data.presentations.size > 0 %}
-  <section id="talks">
-    <h2>Selected Talks</h2>
-    <ul class="entries">
-      {% for t in site.data.presentations %}
-      <li{% if t.lang %} lang="{{ t.lang }}"{% endif %}><span class="what">{% if t.role %}{{ t.role }}: {% endif %}{{ t.title }}{% if t.event %}<span class="where">{{ t.event }}</span>{% endif %}</span><span class="when">{{ t.year }}</span></li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
 
   <section id="service">
     <h2>Service</h2>

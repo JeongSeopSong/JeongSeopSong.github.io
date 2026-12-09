@@ -1,0 +1,16 @@
+---
+layout: default
+title: Selected Talks
+description: Selected talks, policy forums and discussions by Jeongseop Song, School of Real Estate, Konkuk University.
+---
+<main id="main" class="wrap">
+  <ol class="timeline">
+    {% for t in site.data.presentations %}
+    <li{% if t.lang %} lang="{{ t.lang }}"{% endif %}>
+      <p class="yr">{{ t.year }}</p>
+      <p class="talk-title">{{ t.title }}</p>
+      {% if t.event or t.role %}<p class="talk-meta">{% if t.role %}{{ t.role }}{% if t.event %}, {% endif %}{% endif %}{{ t.event }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</main>

@@ -13,7 +13,7 @@ All content lives in data files. Edit them directly on github.com or locally.
 | Journal articles (newest first) | `_data/publications.yml` |
 | Working papers | `_data/working_papers.yml` |
 | Research projects | `_data/projects.yml` |
-| Selected talks (Home, between Research Projects and Service) | `_data/presentations.yml` |
+| Selected talks (Talks page) | `_data/presentations.yml` |
 | Teaching | `_data/teaching.yml` |
 | Committee, editorial and evaluation roles, memberships, referee journals | `_data/service.yml` |
 
@@ -27,10 +27,12 @@ Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `ass
 
 ## Layout
 
-- `index.html`: Home (appointments, education, research interests, research projects, selected talks, service)
-- `research/index.html`: Research (publications and working papers)
+- `index.html`: Home (appointments, education, research interests, research projects, service)
+- `research/index.html`: Research (working papers, then publications)
+- `talks/index.html`: Selected Talks
 - `teaching/index.html`: Teaching
 - `_layouts/default.html`: shared head, search engine metadata, top bar and footer. The CV link appears in the bar once `cv` is set.
-- `assets/css/site.css`: styles
+- `assets/css/site.css`: styles. Colors are CSS variables at the top, with a dark set below them.
+- `assets/js/site.js`: dark mode toggle and the Abstract buttons on the Research page. Without JavaScript, abstracts are shown open.
 - `404.html`: page shown for broken links (not indexed by search engines)
 - `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: site icons
