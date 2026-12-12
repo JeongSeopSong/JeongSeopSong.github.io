@@ -19,6 +19,8 @@ cv: ""
 
 # External profiles. Entries with an empty url are not shown.
 profiles:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/jeongseop-song-phd-2ba9b11a2/
   - label: Google Scholar
     url: ""
   - label: SSRN
