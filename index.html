@@ -67,7 +67,6 @@ layout: default
       <li{% if r.lang %} lang="{{ r.lang }}"{% endif %}><span class="what">{{ r.role }}<span class="where">{{ r.body }}</span></span><span class="when">{{ r.years }}</span></li>
       {% endfor %}
     </ul>
-    <p class="aside">Member of {% for m in site.data.service.memberships %}{% if forloop.last and forloop.length > 1 %} and {% elsif forloop.index > 1 %}, {% endif %}the {{ m.body }} (since {{ m.since }}){% endfor %}.</p>
 
     <h3>Referee</h3>
     <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}.</p>

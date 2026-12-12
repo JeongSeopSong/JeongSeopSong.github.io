@@ -284,7 +284,6 @@ h3 {
 .interests dt { font-weight: 700; }
 .interests dd { margin: 0.1rem 0 0; color: var(--muted); }
 
-.aside { margin: 1rem 0 0; color: var(--muted); }
 .more { margin: 1.25rem 0 0; font-weight: 600; }
 .journals { margin: 0; line-height: 1.7; color: var(--muted); }
 

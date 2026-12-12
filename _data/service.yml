@@ -30,12 +30,6 @@ roles:
     years: 2023
     lang: ko
 
-memberships:
-  - body: American Real Estate and Urban Economics Association
-    since: 2023
-  - body: American Economic Association
-    since: 2022
-
 referee:
   international:
     - Applied Economics
