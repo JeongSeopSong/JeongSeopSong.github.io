@@ -12,7 +12,7 @@ layout: default
       <ul class="contact">
         <li><a class="btn primary" href="mailto:{{ site.email }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>{{ site.email }}</a></li>
         {% if site.cv and site.cv != "" %}<li><a class="btn" href="{{ site.cv | relative_url }}">CV</a></li>{% endif %}
-        {% for profile in site.profiles %}{% if profile.url and profile.url != "" %}<li>{% if profile.icon %}{% capture icon_file %}icons/{{ profile.icon }}.svg{% endcapture %}<a class="btn icon-only {{ profile.icon }}" href="{{ profile.url }}" aria-label="{{ profile.label }}" title="{{ profile.label }}">{% include {{ icon_file }} %}</a>{% else %}<a class="btn" href="{{ profile.url }}">{{ profile.label }}</a>{% endif %}</li>{% endif %}{% endfor %}
+        {% for profile in site.profiles %}{% if profile.url and profile.url != "" %}<li>{% if profile.icon %}<a class="btn icon-only" href="{{ profile.url }}" aria-label="{{ profile.label }}" title="{{ profile.label }}"><img src="{{ profile.icon | relative_url }}" alt="" width="20" height="20"></a>{% else %}<a class="btn" href="{{ profile.url }}">{{ profile.label }}</a>{% endif %}</li>{% endif %}{% endfor %}
       </ul>
     </div>
   </div>

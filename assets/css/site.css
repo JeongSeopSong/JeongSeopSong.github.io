@@ -229,8 +229,11 @@ h1 {
 .btn.primary:hover { border-color: var(--accent-hover); background: var(--accent-hover); color: var(--on-accent); }
 .btn svg { width: 1rem; height: 1rem; flex: none; }
 .btn.icon-only { padding: 0.45rem 0.6rem; }
-.btn.icon-only svg { width: 1.25rem; height: 1.25rem; }
-.btn.linkedin { color: #0a66c2; }
+.btn.icon-only img { display: block; width: 1.25rem; height: 1.25rem; }
+:root[data-theme="dark"] .btn.icon-only img { filter: invert(1); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .btn.icon-only img { filter: invert(1); }
+}
 .btn.small { padding: 0.25rem 0.65rem; border-radius: 7px; font-size: 0.8125rem; }
 
 /* Page title band (Research, Teaching) */

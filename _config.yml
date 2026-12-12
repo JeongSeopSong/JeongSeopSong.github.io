@@ -18,11 +18,11 @@ photo: ""
 cv: ""
 
 # External profiles. Entries with an empty url are not shown. An entry with
-# `icon` shows that icon from _includes/icons/ in place of its label.
+# `icon` (an image path) shows that image in place of its label.
 profiles:
   - label: LinkedIn
     url: https://www.linkedin.com/in/jeongseop-song-phd-2ba9b11a2/
-    icon: linkedin
+    icon: assets/icons/linkedin.png
   - label: Google Scholar
     url: ""
   - label: SSRN
