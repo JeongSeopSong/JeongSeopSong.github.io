@@ -35,4 +35,4 @@ Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `ass
 - `assets/css/site.css`: styles. Colors are CSS variables at the top, with a dark set below them.
 - `assets/js/site.js`: dark mode toggle and the Abstract buttons on the Research page. Without JavaScript, abstracts are shown open.
 - `404.html`: page shown for broken links (not indexed by search engines)
-- `favicon.ico`, `assets/favicon.svg`, `assets/apple-touch-icon.png`: site icons
+- `favicon.ico`, `assets/apple-touch-icon.png`: site icons (Konkuk KU initial wordmark)
