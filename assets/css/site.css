@@ -1,13 +1,13 @@
 :root {
   --bg: #f7f7f8;
   --surface: #ffffff;
-  --text: #16201b;
-  --muted: #56625c;
-  --faint: #7f8a85;
+  --text: #1c1e21;
+  --muted: #5b5f66;
+  --faint: #878b92;
   --rule: #e5e5e8;
-  --accent: #0e5b3e;
-  --accent-hover: #0a4a32;
-  --accent-soft: #e5efea;
+  --accent: #3d4248;
+  --accent-hover: #1c1e21;
+  --accent-soft: #eeeef1;
   --on-accent: #ffffff;
   --band-from: #ededef;
   --band-to: var(--bg);
@@ -25,38 +25,38 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0e1311;
-    --surface: #151c19;
-    --text: #e5ebe8;
-    --muted: #a2afa9;
-    --faint: #75827c;
-    --rule: #26302b;
-    --accent: #7fd1a8;
-    --accent-hover: #a3e0c1;
-    --accent-soft: #19302a;
-    --on-accent: #0e1311;
-    --band-from: #15221d;
+    --bg: #111214;
+    --surface: #18191c;
+    --text: #e6e7ea;
+    --muted: #a7aab0;
+    --faint: #7b7f86;
+    --rule: #2b2d31;
+    --accent: #c5c8cd;
+    --accent-hover: #ffffff;
+    --accent-soft: #24262a;
+    --on-accent: #111214;
+    --band-from: #1b1c1f;
     --chip-bg: #3a2d12;
-    --pill: #262a29;
+    --pill: #2a2c30;
     --chip: #f0cd85;
     --shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0e1311;
-  --surface: #151c19;
-  --text: #e5ebe8;
-  --muted: #a2afa9;
-  --faint: #75827c;
-  --rule: #26302b;
-  --accent: #7fd1a8;
-  --accent-hover: #a3e0c1;
-  --accent-soft: #19302a;
-  --on-accent: #0e1311;
-  --band-from: #15221d;
+  --bg: #111214;
+  --surface: #18191c;
+  --text: #e6e7ea;
+  --muted: #a7aab0;
+  --faint: #7b7f86;
+  --rule: #2b2d31;
+  --accent: #c5c8cd;
+  --accent-hover: #ffffff;
+  --accent-soft: #24262a;
+  --on-accent: #111214;
+  --band-from: #1b1c1f;
   --chip-bg: #3a2d12;
-  --pill: #262a29;
+  --pill: #2a2c30;
   --chip: #f0cd85;
   --shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
   color-scheme: dark;
@@ -85,6 +85,9 @@ body {
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { color: var(--accent-hover); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+/* The accent is gray, so links in running text carry an underline. */
+main p a:not(.btn) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: var(--faint); }
+main p a:not(.btn):hover { text-decoration-color: currentColor; }
 a:focus-visible,
 button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
