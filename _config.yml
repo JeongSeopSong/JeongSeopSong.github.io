@@ -14,7 +14,7 @@ baseurl: ""
 
 # Profile photo and CV, relative to the site root (e.g. assets/img/profile.jpg,
 # assets/cv.pdf). Leave empty to hide.
-photo: ""
+photo: assets/img/profile.jpg
 cv: ""
 
 # External profiles. Entries with an empty url are not shown. An entry with
