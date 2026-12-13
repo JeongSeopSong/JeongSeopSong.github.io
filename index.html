@@ -10,7 +10,7 @@ layout: default
       <h1>{{ site.title }} <span class="name-ko" lang="ko">{{ site.name_ko }}</span></h1>
       <p class="role"><strong>{{ site.role }}</strong><br>{{ site.affiliation }} <span lang="ko">{{ site.affiliation_ko }}</span></p>
       <ul class="contact">
-        <li><a class="btn primary" href="mailto:{{ site.email }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>{{ site.email }}</a></li>
+        <li><a class="btn" href="mailto:{{ site.email }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>{{ site.email }}</a></li>
         {% if site.cv and site.cv != "" %}<li><a class="btn" href="{{ site.cv | relative_url }}">CV</a></li>{% endif %}
         {% for profile in site.profiles %}{% if profile.url and profile.url != "" %}<li>{% if profile.icon %}<a class="icon-link" href="{{ profile.url }}" aria-label="{{ profile.label }}" title="{{ profile.label }}"><img src="{{ profile.icon | relative_url }}" alt="" width="32" height="32"></a>{% else %}<a class="btn" href="{{ profile.url }}">{{ profile.label }}</a>{% endif %}</li>{% endif %}{% endfor %}
       </ul>
