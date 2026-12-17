@@ -12,6 +12,7 @@
   --accent-line: #a3cbb6;
   --accent-wash: #ebf4ef;
   --title: #004a29;
+  --heading: #003a20;
   --photo-bg: #f2f6f4;
   --shadow: 0 8px 24px rgba(0, 112, 62, 0.09);
 
@@ -35,6 +36,7 @@
     --accent-line: #3e6a54;
     --accent-wash: #1c2924;
     --title: #b6e0c9;
+    --heading: #b6e0c9;
     --photo-bg: #1b2420;
     --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
     color-scheme: dark;
@@ -52,6 +54,7 @@
   --accent-line: #3e6a54;
   --accent-wash: #1c2924;
   --title: #b6e0c9;
+  --heading: #b6e0c9;
   --photo-bg: #1b2420;
   --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   color-scheme: dark;
@@ -249,6 +252,7 @@ h2 {
   margin: 0 0 18px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--rule);
+  color: var(--heading);
   font-size: 22px;
   font-weight: 600;
   line-height: 1.25;
