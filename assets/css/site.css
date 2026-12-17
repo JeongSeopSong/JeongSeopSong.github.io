@@ -1,17 +1,19 @@
 :root {
+  /* --accent is Konkuk Heritage Green, #00703E, as in the university's
+     official Communication Mark and Initial Wordmark files. */
   --bg: #ffffff;
   --text: #1e2622;
   --soft: #38433d;
   --muted: #5c6a63;
   --faint: #87938d;
   --rule: #dde5e0;
-  --accent: #0b5b3a;
-  --accent-hover: #073f28;
-  --accent-line: #a8c5b5;
-  --accent-wash: #edf4f0;
-  --title: #123d2b;
+  --accent: #00703e;
+  --accent-hover: #00512d;
+  --accent-line: #a3cbb6;
+  --accent-wash: #ebf4ef;
+  --title: #004a29;
   --photo-bg: #f2f6f4;
-  --shadow: 0 8px 24px rgba(2, 72, 42, 0.09);
+  --shadow: 0 8px 24px rgba(0, 112, 62, 0.09);
 
   --sans: "Source Sans 3", "Source Sans Pro", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 
