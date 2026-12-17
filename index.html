@@ -60,6 +60,18 @@ layout: default
     </ul>
   </section>
 
+  <section id="service">
+    <h2>Service</h2>
+    <ul class="entries">
+      {% for r in site.data.service.roles %}
+      <li{% if r.lang %} lang="{{ r.lang }}"{% endif %}><span class="what">{{ r.role }}<span class="where">{{ r.body }}</span></span><span class="when">{{ r.years }}</span></li>
+      {% endfor %}
+    </ul>
+
+    <h3>Referee</h3>
+    <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}.</p>
+  </section>
+
   <section id="talks">
     <h2>Invited Talks</h2>
     <ol class="timeline">
@@ -71,18 +83,6 @@ layout: default
       </li>
       {% endfor %}
     </ol>
-  </section>
-
-  <section id="service">
-    <h2>Service</h2>
-    <ul class="entries">
-      {% for r in site.data.service.roles %}
-      <li{% if r.lang %} lang="{{ r.lang }}"{% endif %}><span class="what">{{ r.role }}<span class="where">{{ r.body }}</span></span><span class="when">{{ r.years }}</span></li>
-      {% endfor %}
-    </ul>
-
-    <h3>Referee</h3>
-    <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}.</p>
   </section>
 
 </main>

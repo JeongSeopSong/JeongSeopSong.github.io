@@ -27,7 +27,7 @@ Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `ass
 
 ## Layout
 
-- `index.html`: Home (appointments, education, research interests, research projects, invited talks, service)
+- `index.html`: Home (appointments, education, research interests, research projects, service, invited talks)
 - `research/index.html`: Research (working papers, then publications)
 - `talks/index.html`: redirect from the old Talks page to the Invited Talks section of Home
 - `teaching/index.html`: Teaching
