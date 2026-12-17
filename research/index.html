@@ -44,6 +44,7 @@ description: Publications and working papers of Jeongseop Song, School of Real E
         <p class="actions">
           {% if p.abstract %}<button class="btn small btn-abstract" type="button" aria-expanded="false" aria-controls="abs-p{{ forloop.index }}">Abstract</button>{% endif %}
           <a class="btn small primary" href="{{ link }}">{% if p.doi %}DOI{% else %}Article{% endif %}</a>
+          {% if p.article %}<a class="btn small" href="{{ p.article }}">Article</a>{% endif %}
           {% if p.pdf %}<a class="btn small" href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}
           {% if p.ssrn %}<a class="btn small" href="{{ p.ssrn }}">SSRN</a>{% endif %}
         </p>
