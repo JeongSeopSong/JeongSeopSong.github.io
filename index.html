@@ -73,9 +73,6 @@ layout: default
         <li{% if r.lang %} lang="{{ r.lang }}"{% endif %}><span class="what">{{ r.role }}<span class="where">{{ r.body }}</span></span><span class="when">{{ r.years }}</span></li>
         {% endfor %}
       </ul>
-
-      <h4>Referee</h4>
-      <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}.</p>
     </div>
 
     <div class="sub" id="talks">
@@ -89,6 +86,18 @@ layout: default
         </li>
         {% endfor %}
       </ol>
+    </div>
+
+    <div class="sub" id="review">
+      <h3>Editorial &amp; Peer Review</h3>
+      <ul class="entries">
+        {% for r in site.data.service.editorial %}
+        <li{% if r.lang %} lang="{{ r.lang }}"{% endif %}><span class="what">{{ r.role }}<span class="where">{{ r.body }}</span></span><span class="when">{{ r.years }}</span></li>
+        {% endfor %}
+      </ul>
+
+      <h4>Referee</h4>
+      <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}.</p>
     </div>
   </section>
 

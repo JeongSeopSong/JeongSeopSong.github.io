@@ -1,5 +1,7 @@
-# Professional service. Committee, editorial and evaluation roles share one list,
-# newest first. Korean entries keep their original names; `lang: ko` marks them.
+# Professional activities on the home page.
+# `roles`: committee and evaluation roles (Appointments), newest first.
+# `editorial` and `referee`: the Editorial & Peer Review subsection.
+# Korean entries keep their original names; `lang: ko` marks them.
 
 roles:
   - role: Organizing Committee
@@ -25,13 +27,15 @@ roles:
     body: 한국부동산분석학회 국제위원회
     years: 2023–
     lang: ko
-  - role: Editorial Board
-    body: Land and Housing Review (토지주택연구)
-    years: 2023–
   - role: 평가위원
     body: 한국개발연구원 KDI
     years: 2023
     lang: ko
+
+editorial:
+  - role: Editorial Board
+    body: Land and Housing Review (토지주택연구)
+    years: 2023–
 
 referee:
   international:

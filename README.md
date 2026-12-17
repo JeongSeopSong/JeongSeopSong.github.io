@@ -15,7 +15,7 @@ All content lives in data files. Edit them directly on github.com or locally.
 | Research projects | `_data/projects.yml` |
 | Invited talks (home page) | `_data/presentations.yml` |
 | Teaching | `_data/teaching.yml` |
-| Committee, editorial and evaluation roles, memberships, referee journals | `_data/service.yml` |
+| Committee and evaluation roles (`roles`), editorial boards (`editorial`), referee journals (`referee`) | `_data/service.yml` |
 
 Adding a paper: copy an existing entry at the top of `_data/publications.yml` and change the fields. Put `*` after the corresponding author's name. Use `doi` when there is one; otherwise `url`. For accepted papers without an issue yet, write `status: Forthcoming` instead of volume and pages.
 
@@ -27,7 +27,7 @@ Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `ass
 
 ## Layout
 
-- `index.html`: Home: profile column (photo, email, links) beside the introduction, then sections (academic positions, education, research interests, research projects, professional activities: appointments and talks)
+- `index.html`: Home: profile column (photo, email, links) beside the introduction, then sections (academic positions, education, research interests, research projects, professional activities: appointments, talks, editorial & peer review)
 - `research/index.html`: Research (working papers, then publications)
 - `talks/index.html`: redirect from the old Talks page to the Invited Talks section of Home
 - `teaching/index.html`: Teaching
