@@ -52,10 +52,10 @@
 
   <nav class="bar" aria-label="Site">
     <div class="wrap bar-inner">
-      <a class="bar-name" href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>{{ site.title }}</a>
+      <a class="bar-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <div class="bar-links">
+        <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
         <a href="{{ '/research/' | relative_url }}"{% if page.url == "/research/" %} aria-current="page"{% endif %}>Research</a>
-        <a href="{{ '/talks/' | relative_url }}"{% if page.url == "/talks/" %} aria-current="page"{% endif %}>Talks</a>
         <a href="{{ '/teaching/' | relative_url }}"{% if page.url == "/teaching/" %} aria-current="page"{% endif %}>Teaching</a>
         {% if site.cv and site.cv != "" %}<a class="bar-cv" href="{{ site.cv | relative_url }}">CV</a>{% endif %}
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
