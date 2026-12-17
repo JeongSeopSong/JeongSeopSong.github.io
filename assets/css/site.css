@@ -1,17 +1,17 @@
 :root {
   --bg: #ffffff;
-  --text: #23282b;
-  --soft: #3c4448;
-  --muted: #626a6e;
-  --faint: #8a9196;
-  --rule: #e2dbd8;
-  --accent: #800000;
-  --accent-hover: #5c0000;
-  --accent-line: #c9a0a0;
-  --accent-wash: #f8eeee;
-  --title: #3d0000;
-  --photo-bg: #faf5f5;
-  --shadow: 0 8px 24px rgba(128, 0, 0, 0.08);
+  --text: #1e2622;
+  --soft: #38433d;
+  --muted: #5c6a63;
+  --faint: #87938d;
+  --rule: #dde5e0;
+  --accent: #0b5b3a;
+  --accent-hover: #073f28;
+  --accent-line: #a8c5b5;
+  --accent-wash: #edf4f0;
+  --title: #123d2b;
+  --photo-bg: #f2f6f4;
+  --shadow: 0 8px 24px rgba(2, 72, 42, 0.09);
 
   --sans: "Source Sans 3", "Source Sans Pro", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 
@@ -22,35 +22,35 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #1f2123;
-    --text: #e6e4e3;
-    --soft: #d3d1d0;
-    --muted: #aeb3b6;
-    --faint: #8d9397;
-    --rule: #3b3837;
-    --accent: #e8a0a0;
-    --accent-hover: #f6c8c8;
-    --accent-line: #8a5a5a;
-    --accent-wash: #33292a;
-    --title: #f1c4c4;
-    --photo-bg: #2a2627;
+    --bg: #141a17;
+    --text: #e2e8e4;
+    --soft: #cbd4cf;
+    --muted: #a2afa8;
+    --faint: #7e8b84;
+    --rule: #2b3530;
+    --accent: #7cc49e;
+    --accent-hover: #a5dbbd;
+    --accent-line: #3e6a54;
+    --accent-wash: #1c2924;
+    --title: #b6e0c9;
+    --photo-bg: #1b2420;
     --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #1f2123;
-  --text: #e6e4e3;
-  --soft: #d3d1d0;
-  --muted: #aeb3b6;
-  --faint: #8d9397;
-  --rule: #3b3837;
-  --accent: #e8a0a0;
-  --accent-hover: #f6c8c8;
-  --accent-line: #8a5a5a;
-  --accent-wash: #33292a;
-  --title: #f1c4c4;
-  --photo-bg: #2a2627;
+  --bg: #141a17;
+  --text: #e2e8e4;
+  --soft: #cbd4cf;
+  --muted: #a2afa8;
+  --faint: #7e8b84;
+  --rule: #2b3530;
+  --accent: #7cc49e;
+  --accent-hover: #a5dbbd;
+  --accent-line: #3e6a54;
+  --accent-wash: #1c2924;
+  --title: #b6e0c9;
+  --photo-bg: #1b2420;
   --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   color-scheme: dark;
 }
@@ -314,7 +314,7 @@ a.paper-title:hover { color: var(--accent-hover); text-decoration-color: current
 
 .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 
-/* Buttons: thin red outline, square corners. */
+/* Buttons: thin green outline, square corners. */
 .btn {
   display: inline-flex;
   align-items: center;
