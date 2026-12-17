@@ -27,7 +27,7 @@ Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `ass
 
 ## Layout
 
-- `index.html`: Home: profile column (photo, email, links) beside the introduction, then sections (appointments, education, research interests, research projects, professional activities: appointments and talks)
+- `index.html`: Home: profile column (photo, email, links) beside the introduction, then sections (academic positions, education, research interests, research projects, professional activities: appointments and talks)
 - `research/index.html`: Research (working papers, then publications)
 - `talks/index.html`: redirect from the old Talks page to the Invited Talks section of Home
 - `teaching/index.html`: Teaching
