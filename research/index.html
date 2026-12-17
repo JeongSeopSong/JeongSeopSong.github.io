@@ -9,6 +9,7 @@ description: Publications and working papers of Jeongseop Song, School of Real E
   <ul class="page-toc">
     <li><a class="btn" href="#working-papers">Working Papers</a></li>
     <li><a class="btn" href="#publications">Publications</a></li>
+    <li><a class="btn" href="#publications-ko">Publications in Korean</a></li>
   </ul>
 
   <section id="working-papers">
@@ -49,6 +50,28 @@ description: Publications and working papers of Jeongseop Song, School of Real E
           {% if p.ssrn %}<a class="btn small" href="{{ p.ssrn }}">SSRN</a>{% endif %}
         </p>
         {% if p.abstract %}<p class="abstract" id="abs-p{{ forloop.index }}">{{ p.abstract }}</p>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+
+
+  <section id="publications-ko">
+    <h2>Publications in Korean</h2>
+    <ol class="papers">
+      {% for p in site.data.publications_ko %}
+      {% if p.doi %}{% assign link = "https://doi.org/" | append: p.doi %}{% else %}{% assign link = p.url %}{% endif %}
+      {% assign co = "" %}
+      {% for a in p.authors %}{% assign plain = a | remove: "*" %}{% unless plain == site.name_ko %}{% if co == "" %}{% assign co = plain %}{% else %}{% assign co = co | append: "|" | append: plain %}{% endif %}{% endunless %}{% endfor %}
+      <li lang="ko">
+        <a class="paper-title" href="{{ link }}">{{ p.title }}</a>
+        {% if p.title_en %}<p class="title-en" lang="en">{{ p.title_en }}</p>{% endif %}
+        <p class="pub"><em>{{ p.journal }}</em>, {{ p.year }}{% if p.volume %}, {{ p.volume }}{% if p.issue %}({{ p.issue }}){% endif %}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %}</p>
+        {% if co != "" %}{% assign names = co | split: "|" %}<p class="with">with {% for n in names %}{% if forloop.last and forloop.length > 1 %}{% if forloop.length > 2 %},{% endif %} and {% elsif forloop.index > 1 %}, {% endif %}{{ n }}{% endfor %}</p>{% endif %}
+        <p class="actions">
+          <a class="btn small primary" href="{{ link }}">{% if p.doi %}DOI{% else %}{{ p.index | default: "Article" }}{% endif %}</a>
+          {% if p.pdf %}<a class="btn small" href="{{ p.pdf | relative_url }}">PDF</a>{% endif %}
+        </p>
       </li>
       {% endfor %}
     </ol>

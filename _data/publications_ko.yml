@@ -1,0 +1,18 @@
+# Journal articles in Korean, newest first. Shown in the "Publications in
+# Korean" section of the Research page.
+# `authors` keeps the published order (Korean names); * marks the corresponding
+# author. The page lists co-authors as "with ...", leaving out name_ko from
+# _config.yml. `title_en` is the English title the journal prints, shown
+# under the Korean title. `url` is the paper's page (KCI when there is no DOI).
+# Optional: `doi` (used in place of `url`), `index` (e.g. KCI), `pdf`.
+
+- authors: [하주형, 송정섭]
+  title: 앵커리츠의 수익률 전이효과 분석
+  title_en: Analysis of Return Spillover Effects in Anchor REITs
+  journal: 대한부동산학회지
+  index: KCI
+  year: 2026
+  volume: 44
+  issue: 1
+  pages: 213–241
+  url: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003317624

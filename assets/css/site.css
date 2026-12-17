@@ -303,6 +303,7 @@ a.paper-title:hover { color: var(--accent-hover); text-decoration-color: current
 .pub { margin-top: 6px; color: var(--muted); font-size: 16px; }
 .pub em { color: var(--text); font-weight: 600; }
 .with { margin-top: 2px; color: var(--muted); font-size: 16px; }
+.title-en { margin-top: 2px; color: var(--muted); font-size: 16px; }
 
 .chip {
   display: inline-block;

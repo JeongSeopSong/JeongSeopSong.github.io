@@ -12,6 +12,7 @@ All content lives in data files. Edit them directly on github.com or locally.
 | Appointments, education, research interests | `_data/cv.yml` |
 | Journal articles (newest first) | `_data/publications.yml` |
 | Working papers | `_data/working_papers.yml` |
+| Journal articles in Korean | `_data/publications_ko.yml` |
 | Research projects | `_data/projects.yml` |
 | Invited talks (home page) | `_data/presentations.yml` |
 | Teaching | `_data/teaching.yml` |
@@ -28,7 +29,7 @@ Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `ass
 ## Layout
 
 - `index.html`: Home: profile column (photo, email, links) beside the introduction, then sections (academic positions, education, research interests, research projects, professional activities: appointments, talks, editorial & peer review)
-- `research/index.html`: Research (working papers, then publications)
+- `research/index.html`: Research (working papers, publications, then publications in Korean)
 - `talks/index.html`: redirect from the old Talks page to the Invited Talks section of Home
 - `teaching/index.html`: Teaching
 - `_layouts/default.html`: shared head, search engine metadata, top bar and footer. The CV link appears in the bar once `cv` is set.
