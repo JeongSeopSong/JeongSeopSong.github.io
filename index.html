@@ -63,29 +63,33 @@ layout: default
     </ul>
   </section>
 
-  <section id="service">
-    <h2>Service</h2>
-    <ul class="entries">
-      {% for r in site.data.service.roles %}
-      <li{% if r.lang %} lang="{{ r.lang }}"{% endif %}><span class="what">{{ r.role }}<span class="where">{{ r.body }}</span></span><span class="when">{{ r.years }}</span></li>
-      {% endfor %}
-    </ul>
+  <section id="activities">
+    <h2>Professional Activities</h2>
 
-    <h3>Referee</h3>
-    <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}.</p>
-  </section>
+    <div class="sub" id="service">
+      <h3>Appointments</h3>
+      <ul class="entries">
+        {% for r in site.data.service.roles %}
+        <li{% if r.lang %} lang="{{ r.lang }}"{% endif %}><span class="what">{{ r.role }}<span class="where">{{ r.body }}</span></span><span class="when">{{ r.years }}</span></li>
+        {% endfor %}
+      </ul>
 
-  <section id="talks">
-    <h2>Invited Talks</h2>
-    <ol class="timeline">
-      {% for t in site.data.presentations %}
-      <li{% if t.lang %} lang="{{ t.lang }}"{% endif %}>
-        <p class="yr">{{ t.year }}</p>
-        <p class="talk-title">{{ t.title }}</p>
-        {% if t.event or t.role %}<p class="talk-meta">{% if t.role %}{{ t.role }}{% if t.event %}, {% endif %}{% endif %}{{ t.event }}</p>{% endif %}
-      </li>
-      {% endfor %}
-    </ol>
+      <h4>Referee</h4>
+      <p class="journals">{{ site.data.service.referee.international | join: ", " }}; and in Korea, {{ site.data.service.referee.korean | join: ", " }}.</p>
+    </div>
+
+    <div class="sub" id="talks">
+      <h3>Talks</h3>
+      <ol class="timeline">
+        {% for t in site.data.presentations %}
+        <li{% if t.lang %} lang="{{ t.lang }}"{% endif %}>
+          <p class="yr">{{ t.year }}</p>
+          <p class="talk-title">{{ t.title }}</p>
+          {% if t.event or t.role %}<p class="talk-meta">{% if t.role %}{{ t.role }}{% if t.event %}, {% endif %}{% endif %}{{ t.event }}</p>{% endif %}
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
   </section>
 
 </main>
