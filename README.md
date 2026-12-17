@@ -8,7 +8,7 @@ All content lives in data files. Edit them directly on github.com or locally.
 
 | What | File |
 |---|---|
-| Name, title, email, photo, CV, Scholar/SSRN/ORCID links | `_config.yml` |
+| Name, title, email, photo, CV, Scholar/SSRN/ORCID links, home-page introduction (`bio`) | `_config.yml` |
 | Appointments, education, research interests | `_data/cv.yml` |
 | Journal articles (newest first) | `_data/publications.yml` |
 | Working papers | `_data/working_papers.yml` |
@@ -27,12 +27,12 @@ Photo and CV: put the files under `assets/` (e.g. `assets/img/profile.jpg`, `ass
 
 ## Layout
 
-- `index.html`: Home (appointments, education, research interests, research projects, service, invited talks)
+- `index.html`: Home: profile column (photo, email, links) beside the introduction, then sections (appointments, education, research interests, research projects, service, invited talks)
 - `research/index.html`: Research (working papers, then publications)
 - `talks/index.html`: redirect from the old Talks page to the Invited Talks section of Home
 - `teaching/index.html`: Teaching
 - `_layouts/default.html`: shared head, search engine metadata, top bar and footer. The CV link appears in the bar once `cv` is set.
-- `assets/css/site.css`: styles. Colors are CSS variables at the top, with a dark set below them.
+- `assets/css/site.css`: styles. Colors and the font (Source Sans 3, with Pretendard for Korean) are CSS variables at the top, with a dark set below them.
 - `assets/js/site.js`: dark mode toggle and the Abstract buttons on the Research page. Without JavaScript, abstracts are shown open.
 - `404.html`: page shown for broken links (not indexed by search engines)
 - `favicon.ico`, `assets/apple-touch-icon.png`: site icons (Konkuk KU initial wordmark)

@@ -9,6 +9,18 @@ description: >-
   Konkuk University, working on real estate finance, alternative investments
   and the geography of economics and finance.
 
+# Short introduction at the top of the home page, one entry per paragraph.
+# HTML links are allowed.
+bio:
+  - >-
+    I am an Assistant Professor at the School of Real Estate,
+    Konkuk University. My research covers real estate finance,
+    alternative investments and the geography of economics and finance.
+  - >-
+    I received my PhD in Real Estate from the National University of
+    Singapore and taught at the University of Aberdeen Business School
+    before joining Konkuk in 2023.
+
 url: https://jeongseopsong.github.io
 baseurl: ""
 
