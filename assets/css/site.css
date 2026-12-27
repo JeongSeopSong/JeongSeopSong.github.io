@@ -119,6 +119,7 @@ button:focus-visible { outline: 2px solid var(--accent-line); outline-offset: 3p
   font-size: 23px;
   font-weight: 600;
   text-decoration: none;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 .bar-name:hover { color: var(--accent-hover); }
